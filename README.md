@@ -20,10 +20,4 @@ My background in cybersecurity and digital forensics informs my approach to secu
 
 Software architecture · API security · Enterprise systems · Cloud infrastructure · Digital forensics · Network security · System reliability
 
-### Connect With Me
-
-- **Portfolio:** https://martmbithi.github.io
-- **LinkedIn:** https://linkedin.com/in/martin-mbithi-6626b617a
-- **GitHub:** https://github.com/MartMbithi
-
 I value practical engineering, maintainable code and systems built to meet real operational needs.
