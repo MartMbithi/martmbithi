@@ -1,23 +1,23 @@
-# Hi, I'm Martin Mbithi 👋
+# Hi, I'm S7. M4r71 👋
+### Senior Software Engineer |  GovTech's Favourite Headache
 
-### Senior Software Engineer | Cybersecurity | Enterprise Systems & GovTech
+Patron saint of backend systems. Based in Kenya, eight years in, still undefeated against semicolons.
 
-I'm a software engineer based in Kenya with over eight years of experience building and supporting backend systems, enterprise applications and digital services.
+By day I build **[iGrid017](https://eservices.makueni.go.ke/#igrid017)**, the integrated digital superhighway. 
+By night I'm a consultant at **[Devlan Solutions LTD](https://devlan.co.ke)**.
 
-I currently work in the Applications Development section at the Government of Makueni County, contributing to **[iGrid017](https://eservices.makueni.go.ke/#igrid017)**, the county's integrated digital superhighway. My work includes public financial management systems, backend development, API integrations and the services that support revenue, budgeting and expenditure workflows.
+I come from cybersecurity and digital forensics. I don't have trust issues, I have access control.
 
-My background in cybersecurity and digital forensics informs my approach to secure application development, access control, data integrity, auditability and infrastructure security.
+### Miracles Performed (Allegedly Humble)
 
-### What I Work On
+- **Backend Royalty:** I turn vague requirements into working APIs.
+- **Integration Whisperer:** I get banks and payment systems to talk to each other. Politely, even.
+- **Professional Paranoid:** Secure code, access control, Linux hardening. Your input is guilty until sanitised.
+- **Server Necromancer:** Cloud, Linux, deployments. I raise the dead, usually in less than three days.
+- **Query Exorcist:** Database design, optimisation, reporting. Slow queries see me and repent.
 
-- **Backend Engineering:** Application logic, REST APIs, database-driven systems and enterprise workflows.
-- **Systems Integration:** Bank and payment integrations, third-party APIs and automated business processes.
-- **Cybersecurity:** Secure coding, access control, Linux hardening and application security.
-- **Cloud & Infrastructure:** Linux administration, application deployment, server management and hosting.
-- **Data Engineering:** Database design, query optimisation, reporting and data integrity.
-
-### Technical Interests
+### Sermons Available on Request
 
 Software architecture · API security · Enterprise systems · Cloud infrastructure · Digital forensics · Network security · System reliability
 
-I value practical engineering, maintainable code and systems built to meet real operational needs.
+Practical engineering, maintainable code, real problems solved. Amen. 😎
