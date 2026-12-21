@@ -1,5 +1,5 @@
 # Hi, I'm S7. M4r71 👋
-### Senior Software Engineer |  GovTech's Favourite Headache
+### Senior Software Engineer 
 
 Patron saint of backend systems. Based in Kenya, eight years in, still undefeated against semicolons.
 
