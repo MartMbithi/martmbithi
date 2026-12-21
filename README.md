@@ -20,4 +20,4 @@ I come from cybersecurity and digital forensics. I don't have trust issues, I ha
 
 Software architecture · API security · Enterprise systems · Cloud infrastructure · Digital forensics · Network security · System reliability
 
-Practical engineering, maintainable code, real problems solved. Amen. 😎
+Practical engineering, maintainable code, real problems solved.
