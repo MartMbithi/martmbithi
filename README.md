@@ -1,4 +1,4 @@
-# Hi, I'm S7. M4r71 👋
+# Hi, I'm S7. M4r71N 👋
 ### Senior Software Engineer | Tech Evangelist
 
 Patron saint of back-end systems. Based in Kenya, eight years in, still undefeated against semicolons.
